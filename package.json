@@ -1,0 +1,30 @@
+{
+  "name": "security-headers-check",
+  "version": "1.0.0",
+  "description": "Grade a website's HTTP security headers and cookies (CSP, HSTS, clickjacking, cookie flags) and get the exact fix for each.",
+  "type": "module",
+  "bin": {
+    "security-headers-check": "bin/security-headers-check.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "security",
+    "headers",
+    "csp",
+    "hsts",
+    "cookies",
+    "vercel",
+    "netlify",
+    "audit"
+  ],
+  "license": "MIT"
+}
