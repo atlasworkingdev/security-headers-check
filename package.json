@@ -2,6 +2,16 @@
   "name": "security-headers-check",
   "version": "1.0.0",
   "description": "Grade a website's HTTP security headers and cookies (CSP, HSTS, clickjacking, cookie flags) and get the exact fix for each.",
+  "keywords": [
+    "security",
+    "headers",
+    "csp",
+    "hsts",
+    "cookies",
+    "vercel",
+    "netlify",
+    "audit"
+  ],
   "type": "module",
   "bin": {
     "security-headers-check": "bin/security-headers-check.js"
@@ -16,15 +26,13 @@
   "engines": {
     "node": ">=18"
   },
-  "keywords": [
-    "security",
-    "headers",
-    "csp",
-    "hsts",
-    "cookies",
-    "vercel",
-    "netlify",
-    "audit"
-  ],
-  "license": "MIT"
+  "license": "MIT",
+  "homepage": "https://github.com/atlasworkingdev/security-headers-check#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atlasworkingdev/security-headers-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/atlasworkingdev/security-headers-check/issues"
+  }
 }
